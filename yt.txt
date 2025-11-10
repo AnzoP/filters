@@ -1,0 +1,4 @@
+#Blocks unrelated results from search
+www.youtube.com##ytd-shelf-renderer:has(#title:has-text(/^\s*(People also watched|For you|Previously watched|Latest from|Explore more)\s*$/))
+#Blocks unrelated searches from search
+www.youtube.com##ytd-horizontal-card-list-renderer.ytd-item-section-renderer:has-text(People also search for)
